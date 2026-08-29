@@ -1,0 +1,123 @@
+{
+  "hero": {
+    "material": "satin_hero",
+    "grade": "terracotta",
+    "ratio": "3:2",
+    "widths": [
+      1200,
+      1600,
+      2000,
+      2560
+    ]
+  },
+  "hero-portrait": {
+    "material": "satin_hero",
+    "grade": "terracotta",
+    "ratio": "4:5",
+    "widths": [
+      640,
+      900,
+      1200
+    ]
+  },
+  "about": {
+    "material": "corduroy_breit",
+    "grade": "umber",
+    "ratio": "4:5",
+    "widths": [
+      560,
+      840,
+      1120
+    ]
+  },
+  "cat-kleider": {
+    "material": "satin_hero",
+    "grade": "bordeaux2",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "cat-jacken": {
+    "material": "herringbone",
+    "grade": "sepia",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "cat-streetwear": {
+    "material": "denim",
+    "grade": "indigo",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "cat-partywear": {
+    "material": "sequin",
+    "grade": "amber",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "cat-brillen": {
+    "material": "tortoise",
+    "grade": "amber2",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "cat-accessoires": {
+    "material": "leather",
+    "grade": "umber",
+    "ratio": "4:5",
+    "widths": [
+      420,
+      640,
+      900
+    ]
+  },
+  "detail-strick": {
+    "material": "knit",
+    "grade": "sepia",
+    "ratio": "1:1",
+    "widths": [
+      360,
+      540,
+      720
+    ]
+  },
+  "detail-cord": {
+    "material": "corduroy",
+    "grade": "bordeaux2",
+    "ratio": "1:1",
+    "widths": [
+      360,
+      540,
+      720
+    ]
+  },
+  "detail-seide": {
+    "material": "satin",
+    "grade": "amber2",
+    "ratio": "1:1",
+    "widths": [
+      360,
+      540,
+      720
+    ]
+  }
+}
